@@ -1,0 +1,72 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "prompt-composer",
+  "homepage": "https://github.com/nabinkhair42/prompt-composer",
+  "items": [
+    {
+      "name": "prompt-composer",
+      "type": "registry:block",
+      "title": "Prompt composer",
+      "description": "A ChatGPT-style message box with rich text, inline tool pills, slash commands, attachments with previews, dictation and a send, stop and voice button.",
+      "dependencies": [
+        "@tiptap/core@^3.35.1",
+        "@tiptap/extension-bubble-menu@^3.35.1",
+        "@tiptap/extensions@^3.35.1",
+        "@tiptap/pm@^3.35.1",
+        "@tiptap/react@^3.35.1",
+        "@tiptap/starter-kit@^3.35.1",
+        "lucide-react",
+        "pdfjs-dist@^6.5.438"
+      ],
+      "registryDependencies": [
+        "attachment",
+        "button",
+        "button-group",
+        "command",
+        "dialog",
+        "dropdown-menu",
+        "input-group",
+        "kbd",
+        "toggle",
+        "toggle-group",
+        "tooltip"
+      ],
+      "files": [
+        {
+          "path": "src/components/prompt-composer.tsx",
+          "type": "registry:component",
+          "target": "@components/prompt-composer.tsx"
+        },
+        {
+          "path": "src/components/prompt-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/prompt-editor.tsx"
+        },
+        {
+          "path": "src/lib/pdfjs-worker.d.ts",
+          "type": "registry:lib",
+          "target": "@lib/pdfjs-worker.d.ts"
+        }
+      ],
+      "docs": "The prompt composer uses Base UI component APIs. Install it in a shadcn project whose style is a base-* style, for example base-nova or base-luma.",
+      "categories": ["chat", "input"]
+    },
+    {
+      "name": "model-switcher",
+      "type": "registry:component",
+      "title": "Model switcher",
+      "description": "A model picker with the latest models and a description for each, older models in a submenu and the oldest in a sub-submenu.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["button", "dropdown-menu"],
+      "files": [
+        {
+          "path": "src/components/model-switcher.tsx",
+          "type": "registry:component",
+          "target": "@components/model-switcher.tsx"
+        }
+      ],
+      "docs": "The model switcher uses Base UI component APIs. Install it in a shadcn project whose style is a base-* style.",
+      "categories": ["chat"]
+    }
+  ]
+}
